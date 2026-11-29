@@ -18,7 +18,7 @@
 
 I'm a Computer Science student at Georgia Tech. I like the systems underneath machine learning: the clusters, queues and schedulers that let models train, scale and serve.
 
-- 🔬 **Now:** Student Researcher at Georgia Tech's PAIR Lab, working on reinforcement learning
+- 🔬 **Now:** Student Researcher at Georgia Tech's PAIR Lab, working on World Models
 - 🎓 **B.S. Computer Science**, Georgia Tech
 
 ## 🎯 What I work on
