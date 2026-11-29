@@ -52,8 +52,6 @@ I'm a Computer Engineering student at Georgia Tech. I like the systems underneat
 
 | Project | What it does | Built with |
 |:--|:--|:--|
-| ☸️ **[KubeRay](https://github.com/kuberay-project/kuberay/pull/5448)**<br/><sub>open-source PR</sub> | Fixed the RayCluster GCS fault-tolerance cleanup Job inheriting the head Pod's anti-affinity. GKE Autopilot rejected the Job, which leaked the Redis namespace and stalled cluster deletion. | Go · Kubernetes · Ray |
-| 🔥 **[TorchRL](https://github.com/pytorch/rl/pulls?q=is%3Apr+author%3Asramireddy2)**<br/><sub>2 merged PRs</sub> | Got PyTorch RL's optional-dependency CI job running again after it had stopped at test collection on every push to `main` for weeks. [#4679](https://github.com/pytorch/rl/pull/4679) made the trainer tests' Hydra imports optional, so 278 tests collect again; [#4685](https://github.com/pytorch/rl/pull/4685) fixed the TD-MPC2 planner failures that the restored run uncovered. | Python · PyTorch · pytest |
 | 🕸️ **[NetTwin](https://github.com/sramireddy2/NetTwin)** | A team of AI agents troubleshoots a containerized digital twin of a network (FRR routers running OSPF and BGP, VLANs, nftables). Agents act only through two typed MCP servers, and an independent verifier checks every fix before a person approves it. Benchmarked on 22 planted faults. | Python · MCP · containerlab · Docker |
 
 <img src="https://img.shields.io/badge/Distributed_Systems_%26_Backend-161B22?style=for-the-badge&logo=apachekafka&labelColor=0D1117&logoColor=39D353" alt="Distributed Systems and Backend"/>
@@ -77,6 +75,14 @@ I'm a Computer Engineering student at Georgia Tech. I like the systems underneat
 | 👁️ **[RetinAI](https://devpost.com/software/retinai-bfdi2u)** | Chrome extension that adapts any webpage to an accessibility profile, with Gemini on the DOM, ElevenLabs spoken summaries and Snowflake analytics. | Node.js · Firebase · Gemini |
 | 🏎️ **[ApexLens](https://devpost.com/software/apexlens)** | AI race strategist for Formula 1. Embeds F1 telemetry into a Pinecone vector database so similarity search can surface comparable race situations, and Gemini turns them into live strategy insights like undercut calls and tire degradation. | Python · FastAPI · Pinecone · React |
 | 🏥 **[LifeLine](https://devpost.com/software/lifeline-q1r42u)** | Computer-vision monitor for ICU patients: face, emotion and head-pose tracking with movement alerts and a live dashboard, to help nurses respond faster. | Python · MediaPipe · DeepFace |
+
+## 🌱 Open Source
+
+| Project | What it is | My contribution |
+|:--|:--|:--|
+| 🔥 **[TorchRL](https://github.com/pytorch/rl)** | PyTorch's reinforcement learning library | Restored the optional-dependency CI job ([#4679](https://github.com/pytorch/rl/pull/4679), [#4685](https://github.com/pytorch/rl/pull/4685)) |
+| 🏭 **[Sample Factory](https://github.com/alex-petrenko/sample-factory)** | High-throughput reinforcement learning framework | Made checkpoints saved before the 2022 model refactors load again ([#338](https://github.com/alex-petrenko/sample-factory/pull/338)) |
+| ☸️ **[KubeRay](https://github.com/kuberay-project/kuberay)** | Kubernetes operator for Ray | Fixed the Redis cleanup Job for fault-tolerant clusters ([#5448](https://github.com/kuberay-project/kuberay/pull/5448)) |
 
 ## 🛠️ Tech Stack
 
