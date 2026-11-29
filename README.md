@@ -16,10 +16,10 @@
 
 ## 👋 Hi, I'm Shashank
 
-I'm a Computer Engineering student at Georgia Tech. I like the systems underneath machine learning: the clusters, queues and schedulers that let models train, scale and serve.
+I'm a Computer Science student at Georgia Tech. I like the systems underneath machine learning: the clusters, queues and schedulers that let models train, scale and serve.
 
 - 🔬 **Now:** Student Researcher at Georgia Tech's PAIR Lab, working on reinforcement learning
-- 🎓 **B.S. Computer Engineering**, Georgia Tech
+- 🎓 **B.S. Computer Science**, Georgia Tech
 
 ## 🎯 What I work on
 
