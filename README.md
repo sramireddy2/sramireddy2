@@ -80,7 +80,7 @@ I'm a Computer Science student at Georgia Tech. I like the systems underneath ma
 
 | Project | What it is | My contribution |
 |:--|:--|:--|
-| 🔥 **[TorchRL](https://github.com/pytorch/rl)** | PyTorch's reinforcement learning library | Restored the optional-dependency CI job ([#4679](https://github.com/pytorch/rl/pull/4679), [#4685](https://github.com/pytorch/rl/pull/4685)) |
+| 🔥 **[TorchRL](https://github.com/pytorch/rl)** | PyTorch's reinforcement learning library | Found and fixed target networks updating once per batch instead of after every optimizer step when the hook was added with `register()` ([issue #4723](https://github.com/pytorch/rl/issues/4723), [fix #4724](https://github.com/pytorch/rl/pull/4724)); restored the optional-dependency CI job ([#4679](https://github.com/pytorch/rl/pull/4679), [#4685](https://github.com/pytorch/rl/pull/4685)) |
 | 🏭 **[Sample Factory](https://github.com/alex-petrenko/sample-factory)** | High-throughput reinforcement learning framework | Made checkpoints saved before the 2022 model refactors load again ([#338](https://github.com/alex-petrenko/sample-factory/pull/338)) |
 | ☸️ **[KubeRay](https://github.com/kuberay-project/kuberay)** | Kubernetes operator for Ray | Fixed the Redis cleanup Job for fault-tolerant clusters ([#5448](https://github.com/kuberay-project/kuberay/pull/5448)) |
 
