@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,100:161B22&height=170&section=header&text=Shashank%20Ramireddy&fontSize=46&fontColor=E6EDF3&fontAlignY=42&desc=Computer%20Engineering%20%40%20Georgia%20Tech&descSize=16&descAlignY=68&descColor=8B949E&animation=fadeIn" alt="Shashank Ramireddy, Computer Engineering at Georgia Tech" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,100:161B22&height=170&section=header&text=Shashank%20Ramireddy&fontSize=46&fontColor=E6EDF3&fontAlignY=42&desc=Computer%20Science%20%40%20Georgia%20Tech&descSize=16&descAlignY=68&descColor=8B949E&animation=fadeIn" alt="Shashank Ramireddy, Computer Science at Georgia Tech" width="100%"/>
 </p>
 
 <p align="center">
