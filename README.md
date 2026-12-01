@@ -78,11 +78,11 @@ I'm a Computer Science student at Georgia Tech. I like the systems underneath ma
 
 ## 🌱 Open Source
 
-| Project | What it is | My contribution |
-|:--|:--|:--|
-| 🔥 **[TorchRL](https://github.com/pytorch/rl)** | PyTorch's reinforcement learning library | • Found and fixed prioritized replay never updating its priorities when a trainer uses an optimization stepper, so CQL sampled uniformly ([issue #4715](https://github.com/pytorch/rl/issues/4715), [fix #4716](https://github.com/pytorch/rl/pull/4716))<br/>• Found and fixed target networks updating once per batch instead of after every optimizer step when the hook was added with `register()` ([issue #4723](https://github.com/pytorch/rl/issues/4723), [fix #4724](https://github.com/pytorch/rl/pull/4724))<br/>• Restored the optional-dependency CI job ([#4679](https://github.com/pytorch/rl/pull/4679), [#4685](https://github.com/pytorch/rl/pull/4685)) |
-| 🏭 **[Sample Factory](https://github.com/alex-petrenko/sample-factory)** | High-throughput reinforcement learning framework | Made checkpoints saved before the 2022 model refactors load again ([#338](https://github.com/alex-petrenko/sample-factory/pull/338)) |
-| ☸️ **[KubeRay](https://github.com/kuberay-project/kuberay)** | Kubernetes operator for Ray | Fixed the Redis cleanup Job for fault-tolerant clusters ([#5448](https://github.com/kuberay-project/kuberay/pull/5448)) |
+| Project | Merged PRs | Highlights |
+|:--|:-:|:--|
+| 🔥 **[TorchRL](https://github.com/pytorch/rl)**<br/><sub>PyTorch's RL library</sub> | [![Merged PRs in TorchRL](https://img.shields.io/github/issues-search/pytorch/rl?query=is%3Apr%20is%3Amerged%20author%3Asramireddy2&label=merged&style=flat-square&labelColor=0D1117&color=161B22&logo=github&logoColor=39D353)](https://github.com/pytorch/rl/pulls?q=is%3Apr+is%3Amerged+author%3Asramireddy2) | Found and fixed prioritized replay never updating its priorities in CQL training ([#4716](https://github.com/pytorch/rl/pull/4716))<br/>Found and fixed target networks updating once per batch instead of after every optimizer step when added with `register()` ([#4724](https://github.com/pytorch/rl/pull/4724)) |
+| ☸️ **[KubeRay](https://github.com/kuberay-project/kuberay)**<br/><sub>Kubernetes operator for Ray</sub> | [![Merged PRs in KubeRay](https://img.shields.io/github/issues-search/kuberay-project/kuberay?query=is%3Apr%20is%3Amerged%20author%3Asramireddy2&label=merged&style=flat-square&labelColor=0D1117&color=161B22&logo=github&logoColor=39D353)](https://github.com/kuberay-project/kuberay/pulls?q=is%3Apr+is%3Amerged+author%3Asramireddy2) | Fixed the Redis cleanup Job for fault-tolerant clusters ([#5448](https://github.com/kuberay-project/kuberay/pull/5448)) |
+| 🏭 **[Sample Factory](https://github.com/alex-petrenko/sample-factory)**<br/><sub>High-throughput RL framework</sub> | [![Merged PRs in Sample Factory](https://img.shields.io/github/issues-search/alex-petrenko/sample-factory?query=is%3Apr%20is%3Amerged%20author%3Asramireddy2&label=merged&style=flat-square&labelColor=0D1117&color=161B22&logo=github&logoColor=39D353)](https://github.com/alex-petrenko/sample-factory/pulls?q=is%3Apr+is%3Amerged+author%3Asramireddy2) | Made checkpoints saved before the 2022 model refactors load again ([#338](https://github.com/alex-petrenko/sample-factory/pull/338)) |
 
 ## 🛠️ Tech Stack
 
