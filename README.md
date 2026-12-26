@@ -31,7 +31,7 @@ I'm a Computer Science student at Georgia Tech. I like the systems underneath ma
     </td>
     <td width="50%" valign="top">
       <h3>⚙️ ML Infrastructure</h3>
-      Kubernetes operators for distributed ML (<a href="https://github.com/kuberay-project/kuberay/pull/5448">KubeRay</a>), and AI agents that change infrastructure only through typed tools and verified fixes (<a href="https://github.com/sramireddy2/NetTwin">NetTwin</a>).
+      Kubernetes operators for distributed ML (<a href="https://github.com/kuberay-project/kuberay/pull/5448">KubeRay</a>), GPU attention that gives the same bits every time (<a href="https://github.com/sramireddy2/exactattention">ExactAttention</a>), and AI agents that change infrastructure only through typed tools and verified fixes (<a href="https://github.com/sramireddy2/NetTwin">NetTwin</a>).
     </td>
   </tr>
   <tr>
@@ -52,26 +52,44 @@ I'm a Computer Science student at Georgia Tech. I like the systems underneath ma
 
 | Project | What it does | Built with |
 |:--|:--|:--|
-| 🕸️ **[NetTwin](https://github.com/sramireddy2/NetTwin)** | A team of AI agents troubleshoots a containerized digital twin of a network (FRR routers running OSPF and BGP, VLANs, nftables). Agents act only through two typed MCP servers, and an independent verifier checks every fix before a person approves it. Benchmarked on 22 planted faults. | Python · MCP · containerlab · Docker |
+| 🕸️ **[NetTwin](https://github.com/sramireddy2/NetTwin)** | A team of AI agents troubleshoots a containerized digital twin of a network (FRR routers running OSPF and BGP, VLANs, nftables). Agents act only through two typed MCP servers, and an independent verifier checks every fix before a person approves it. Benchmarked on 53 planted faults. | Python · Go · MCP · containerlab · Docker |
+| 🎯 **[ExactAttention](https://github.com/sramireddy2/exactattention)** | GPU attention that returns the same bits for any batch size, cache split or chip, by making the order of addition irrelevant. Checked bit for bit on an x86 CPU, an Intel GPU and an NVIDIA GPU. 222 tests. | Python · PyTorch · Triton |
+| 🔬 **[Bilinear Autoencoder Stability](https://github.com/sramireddy2/bilinear-ae-seed-stability)** | Interpretability study of which features come back when an autoencoder is retrained from a new seed, comparing bilinear autoencoders with TopK SAEs. | Python · PyTorch |
+| 🚨 **[Anomaly Detector](https://github.com/sramireddy2/realtimedatadetection)** | Streaming anomaly detection that combines an Isolation Forest with rolling z-scores, with a baseline per user, drift flags and alert cooldowns. | Python · scikit-learn |
 
 <img src="https://img.shields.io/badge/Distributed_Systems_%26_Backend-161B22?style=for-the-badge&logo=apachekafka&labelColor=0D1117&logoColor=39D353" alt="Distributed Systems and Backend"/>
 
 | Project | What it does | Built with |
 |:--|:--|:--|
-| 🚌 **[Headway](https://github.com/sramireddy2/marta-headway)** | Detects bus bunching in Atlanta in real time. Streams MARTA's GTFS-Realtime feed for ~175 buses into Kafka (partitioned by route to keep each line in order), measures gaps in Spark, and pushes a live map over WebSockets once a second. 202 tests plus JMH concurrency benchmarks. | Java 21 · Kafka · Spark · Spring Boot · Docker |
+| 🚌 **[Headway](https://github.com/sramireddy2/marta-headway)** | Detects bus bunching in Atlanta in real time. Streams MARTA's GTFS-Realtime feed for ~175 buses into Kafka (partitioned by route to keep each line in order), measures gaps in Spark, and pushes a live map over WebSockets once a second. 392 Java and JavaScript tests plus JMH concurrency benchmarks. | Java 21 · Kafka · Spark · Spring Boot · Docker |
 | 🧬 **[cellengine](https://github.com/sramireddy2/cellengine)** | Interactive single-cell RNA-seq clustering service. Django REST API, Postgres, a Redis job queue and S3 storage, with workers autoscaled on queue depth by KEDA on Kubernetes. Caching the expensive graph makes re-clustering take **~1 s instead of ~6 s**. | Django · PostgreSQL · Redis · Kubernetes |
+
+<img src="https://img.shields.io/badge/Systems_%26_Networking-161B22?style=for-the-badge&logo=linux&labelColor=0D1117&logoColor=39D353" alt="Systems and Networking"/>
+
+| Project | What it does | Built with |
+|:--|:--|:--|
+| 📡 **[netload](https://github.com/sramireddy2/netload)** | File transfer that adapts its speed so the rest of your network stays responsive. On an emulated 20 Mbit/s link it adds **14 ms** of delay instead of 190 ms while using 94% of the bandwidth. TLS 1.3, and resumes after dropped connections. | Go · C++17 · Linux |
+| 🧭 **[CorePilot](https://github.com/sramireddy2/corepilot)** | Runs batches of jobs on Linux and measures how many to run at once, with how many threads each. Every job gets its own cgroup, and jobs pause when memory runs short. Took a NumPy batch from **281 s to 8 s** against running 8 jobs at once with default threads. | C++20 · cgroups v2 · systemd |
+
+<img src="https://img.shields.io/badge/Robotics_%26_Embedded-161B22?style=for-the-badge&logo=espressif&labelColor=0D1117&logoColor=39D353" alt="Robotics and Embedded"/>
+
+| Project | What it does | Built with |
+|:--|:--|:--|
+| 🤖 **[ESP32 Robot Controller](https://github.com/sramireddy2/esp32-ros2-robot)** | Real-time drive controller for a two-wheeled ROS 2 robot, running on a real ESP32 with simulated motors. A 1 kHz control loop wakes within **±7 µs** even under Wi-Fi traffic, with a safety state machine and automatic firmware rollback. | C · FreeRTOS · micro-ROS |
 
 <img src="https://img.shields.io/badge/Performance_%26_Algorithms-161B22?style=for-the-badge&logo=rust&labelColor=0D1117&logoColor=39D353" alt="Performance and Algorithms"/>
 
 | Project | What it does | Built with |
 |:--|:--|:--|
-| 🟩 **[Wordle Solver](https://github.com/sramireddy2/rustwordlesolver)** | Entropy-driven solver with an exact branch-and-bound endgame. Solves all 2,315 answers in six guesses or fewer, averaging **3.46**, and benchmarks every answer in 2–3 s. | Rust |
+| 🟩 **[Wordle Solver](https://github.com/sramireddy2/rustwordlesolver)** | Entropy-driven solver with an exact branch-and-bound endgame. Solves all 2,315 answers in six guesses or fewer, averaging **3.46**. | Rust |
 | 🎵 **[fifths](https://github.com/sramireddy2/fifths)** | Real-time instrument tuner. YIN pitch detection is fed by a lock-free single-producer ring buffer, so the audio thread never takes a lock. | C++20 · CMake · miniaudio |
 
 <img src="https://img.shields.io/badge/Apps_%26_Hackathons-161B22?style=for-the-badge&logo=devpost&labelColor=0D1117&logoColor=39D353" alt="Apps and Hackathons"/>
 
 | Project | What it does | Built with |
 |:--|:--|:--|
+| 🎓 **[ECE 2020 Vis-Tool](https://ece2020vistool.github.io)** | Interactive visualizations for Georgia Tech's digital design course: K-maps, number systems, state machines and a RISC-V datapath, with a practice mode that checks answers. | JavaScript · React · Vite |
+| 💊 **[MediGuide](https://mediguide-mannm.vercel.app)** | Medication information for caregivers, answered from reviewed sources with citations. Five-person team project; I built the source ingestion and the private document workspace. | Python · Django · PostgreSQL |
 | 👁️ **[RetinAI](https://devpost.com/software/retinai-bfdi2u)** | Chrome extension that adapts any webpage to an accessibility profile, with Gemini on the DOM, ElevenLabs spoken summaries and Snowflake analytics. | Node.js · Firebase · Gemini |
 | 🏎️ **[ApexLens](https://devpost.com/software/apexlens)** | AI race strategist for Formula 1. Embeds F1 telemetry into a Pinecone vector database so similarity search can surface comparable race situations, and Gemini turns them into live strategy insights like undercut calls and tire degradation. | Python · FastAPI · Pinecone · React |
 | 🏥 **[LifeLine](https://devpost.com/software/lifeline-q1r42u)** | Computer-vision monitor for ICU patients: face, emotion and head-pose tracking with movement alerts and a live dashboard, to help nurses respond faster. | Python · MediaPipe · DeepFace |
