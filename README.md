@@ -18,9 +18,6 @@
 
 I'm a Computer Science student at Georgia Tech. I'm into mechanistic interpretability, reinforcement learning and AI alignment research. I also like the systems underneath machine learning: the clusters, queues and schedulers that let models train, scale and serve.
 
-- 🔬 **Now:** Student Researcher at Georgia Tech's PAIR Lab, working on World Models
-- 🎓 **B.S. Computer Science**, Georgia Tech
-
 ## 🚀 My Work
 
 <img src="https://img.shields.io/badge/ML_Infrastructure_%26_AI_Systems-161B22?style=for-the-badge&logo=kubernetes&labelColor=0D1117&logoColor=39D353" alt="ML Infrastructure and AI Systems"/>
