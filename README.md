@@ -16,35 +16,10 @@
 
 ## 👋 Hi, I'm Shashank
 
-I'm a Computer Science student at Georgia Tech. I like the systems underneath machine learning: the clusters, queues and schedulers that let models train, scale and serve.
+I'm a Computer Science student at Georgia Tech. I'm into mechanistic interpretability, reinforcement learning and AI alignment research. I also like the systems underneath machine learning: the clusters, queues and schedulers that let models train, scale and serve.
 
 - 🔬 **Now:** Student Researcher at Georgia Tech's PAIR Lab, working on World Models
 - 🎓 **B.S. Computer Science**, Georgia Tech
-
-## 🎯 What I work on
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🧠 Reinforcement Learning</h3>
-      Research at GT's PAIR Lab on how agents learn from interaction, plus open-source work on PyTorch's RL library (<a href="https://github.com/pytorch/rl/pull/4679">TorchRL</a>).
-    </td>
-    <td width="50%" valign="top">
-      <h3>⚙️ ML Infrastructure</h3>
-      Kubernetes operators for distributed ML (<a href="https://github.com/kuberay-project/kuberay/pull/5448">KubeRay</a>), GPU attention that gives the same bits every time (<a href="https://github.com/sramireddy2/exactattention">ExactAttention</a>), and AI agents that change infrastructure only through typed tools and verified fixes (<a href="https://github.com/sramireddy2/NetTwin">NetTwin</a>).
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🌐 Distributed Systems</h3>
-      Partitioned streams, ordering and windowed processing with Kafka and Spark (<a href="https://github.com/sramireddy2/marta-headway">Headway</a>), and workers that autoscale on queue depth (<a href="https://github.com/sramireddy2/cellengine">cellengine</a>).
-    </td>
-    <td width="50%" valign="top">
-      <h3>🧱 Backend Engineering</h3>
-      REST and WebSocket APIs, Postgres, Redis, job queues and typed tool servers, shipped with Docker, CI and real test suites.
-    </td>
-  </tr>
-</table>
 
 ## 🚀 My Work
 
