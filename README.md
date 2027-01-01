@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://sramireddy2.github.io">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&pause=1200&color=39D353&center=true&vCenter=true&width=640&lines=%24+reinforcement+learning+research+%40+GT+PAIR+Lab;%24+ml+infrastructure+on+kubernetes+and+ray;%24+distributed%2C+real-time+data+systems;%24+backends+with+queues%2C+caches+and+tests" alt="Reinforcement learning, ML infrastructure, distributed systems, backend engineering"/>
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&pause=1200&color=39D353&center=true&vCenter=true&width=640&lines=%24+reinforcement+learning+research+%40+GT+PAIR+Lab;%24+mechanistic+interpretability+and+ai+alignment;%24+ml+infrastructure+on+kubernetes+and+ray;%24+distributed%2C+real-time+data+systems;%24+backends+with+queues%2C+caches+and+tests" alt="Reinforcement learning, mechanistic interpretability and AI alignment, ML infrastructure, distributed systems, backend engineering"/>
   </a>
 </p>
 
@@ -111,7 +111,7 @@ I'm a Computer Science student at Georgia Tech. I'm into mechanistic interpretab
 </p>
 
 <p align="center">
-  <b>Let's talk about RL, ML infra, distributed systems or backend roles.</b><br/>
+  <b>Let's talk about RL, interpretability and alignment research, or ML infra, distributed systems and backend roles.</b><br/>
   <a href="mailto:sramireddy7@gatech.edu"><code>sramireddy7@gatech.edu</code></a>
 </p>
 
